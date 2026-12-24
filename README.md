@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="./assets/besos.gif" width="360" alt="banner" />
+  <img src="./assets/besos.gif" width="550" alt="banner" />
 
   <h3>Hi, I'm Taha 👋</h3>
 
